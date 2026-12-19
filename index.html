@@ -1,25 +1,195 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#050914">
-    <meta name="description" content="CraftLandTR Minecraft Survival Multiplayer sunucusu">
-    <title>CraftLandTR | Macera Burada Başlar</title>
-    <script type="module" crossorigin src="./assets/index-D1K8abK4.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-324LwRhR.css">
-  </head>
-  <body>
-    <div id="app">
-      <div class="boot-screen">
-        <span class="boot-mark">C</span>
-        <p>CRAFTLAND<span>TR</span></p>
-        <h1>Macera Burada Başlar.</h1>
-        <span class="boot-ip">Java Edition · 1.21.11 · Craftlandtr.aternos.me</span>
-        <small>Site yükleniyor… Bu ekran kaybolmuyorsa sayfayı yenileyin.</small>
-      </div>
-    </div>
-    <style>.boot-screen{text-align:center;color:#eef6ff;background:radial-gradient(at 50% 70%,#10273a,#050914 68%);flex-direction:column;justify-content:center;align-items:center;min-height:100vh;padding:24px;font:14px/1.6 system-ui,sans-serif;display:flex}.boot-mark{color:#5de4d8;border:1px solid #5de4d8;place-items:center;width:54px;height:54px;font-size:26px;font-weight:800;display:grid}.boot-screen p{letter-spacing:2px;font-size:12px;font-weight:800}.boot-screen p span{color:#5de4d8}.boot-screen h1{margin:10px 0;font-size:clamp(28px,6vw,52px)}.boot-ip{color:#a7bacd}.boot-screen small{color:#8296aa;margin-top:24px}</style>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CraftLandTR | Ansiklopedi</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#050914;color:#edf6ff;font-family:Arial,sans-serif}
+header{padding:25px 8%;background:#0b1424;border-bottom:1px solid #1d344b}
+.logo{font-size:25px;font-weight:bold;color:#5de4d8}
+nav{margin-top:20px}
+nav a{color:#b9c9d9;text-decoration:none;margin-right:20px}
+.hero{text-align:center;padding:65px 20px;background:radial-gradient(circle,#16354a,#050914 70%)}
+.hero h1{font-size:42px;margin:0;color:#5de4d8}
+.hero p{color:#a8bacd}
+.container{max-width:1100px;margin:35px auto;padding:0 20px}
+input{width:100%;padding:17px;border-radius:10px;border:1px solid #29445c;background:#101d2d;color:white;font-size:16px}
+.categories{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+button{background:#14283a;color:#bfe8e9;border:1px solid #285064;padding:10px 16px;border-radius:8px;cursor:pointer}
+button.active,button:hover{background:#17605f;color:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:#0d1929;border:1px solid #1c344a;border-radius:12px;padding:22px}
+.card h2{color:#5de4d8;font-size:20px}
+.card p{color:#b4c4d5;line-height:1.7}
+.card h3{color:#d7f5f2}
+.tag{font-size:12px;color:#5de4d8}
+footer{text-align:center;padding:35px;color:#71869b}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">✦ CRAFTLANDTR</div>
+<nav>
+<a href="index.html">Ana Sayfa</a>
+<a href="#ansiklopedi">Ansiklopedi</a>
+<a href="#sistemler">Sistemler</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>CraftLandTR Ansiklopedisi</h1>
+<p>Sunucumuzdaki sistemleri, özellikleri ve komutları keşfet.</p>
+<p>Java Edition · 1.21.11 · Craftlandtr.aternos.me</p>
+</section>
+
+<main class="container" id="ansiklopedi">
+<input id="search" placeholder="🔎 Sistem, komut veya konu ara...">
+
+<div class="categories">
+<button class="active" onclick="filter('all',this)">Tümü</button>
+<button onclick="filter('smp',this)">SMP</button>
+<button onclick="filter('skyblock',this)">SkyBlock</button>
+<button onclick="filter('essentials',this)">EssentialsX</button>
+<button onclick="filter('ekonomi',this)">Ekonomi</button>
+<button onclick="filter('genel',this)">Genel</button>
+</div>
+
+<div class="grid" id="sistemler">
+
+<article class="card" data-category="genel">
+<span class="tag">SUNUCU</span>
+<h2>CraftLandTR Nedir?</h2>
+<p>CraftLandTR, Minecraft Java Edition 1.21.11 sürümünde macera ve oyuncu etkileşimi odaklı bir Minecraft sunucusudur.</p>
+<h3>Sunucu Bilgileri</h3>
+<p>Adres: Craftlandtr.aternos.me<br>Sürüm: Java 1.21.11<br>Oyun modları: SMP ve SkyBlock.</p>
+</article>
+
+<article class="card" data-category="smp">
+<span class="tag">SMP</span>
+<h2>Survival Multiplayer</h2>
+<p>SMP dünyasında oyuncular hayatta kalır, kaynak toplar, yapılar inşa eder ve kendi maceralarını oluşturur.</p>
+<h3>Temel özellikler</h3>
+<p>Kaynak toplama, madencilik, keşif, yapı inşa etme ve oyuncularla etkileşim.</p>
+</article>
+
+<article class="card" data-category="smp">
+<span class="tag">SMP</span>
+<h2>Ev Sistemi</h2>
+<p>Ev sistemi, oyuncuların belirledikleri konumlara daha sonra geri dönebilmelerini sağlar.</p>
+<h3>Komutlar</h3>
+<p>/sethome - Ev kaydetme<br>/home - Eve gitme<br>/homes - Evleri görüntüleme<br>/delhome - Ev silme</p>
+</article>
+
+<article class="card" data-category="smp">
+<span class="tag">SMP</span>
+<h2>Oyuncu Işınlanma</h2>
+<p>Diğer oyunculara ışınlanma isteği gönderebilirsin.</p>
+<h3>Komutlar</h3>
+<p>/tpa Oyuncu - Işınlanma isteği<br>/tpaccept - İsteği kabul etme<br>/tpdeny - İsteği reddetme</p>
+</article>
+
+<article class="card" data-category="smp">
+<span class="tag">SMP</span>
+<h2>Rastgele Işınlanma</h2>
+<p>RTP sistemi oyuncuları rastgele bir konuma gönderir. Yeni bölgeler keşfetmek ve kaynak toplamak için kullanılabilir.</p>
+<p>Komut: /rtp</p>
+</article>
+
+<article class="card" data-category="essentials">
+<span class="tag">ESSENTIALSX</span>
+<h2>EssentialsX Nedir?</h2>
+<p>EssentialsX, Minecraft sunucularına çeşitli yönetim, ekonomi ve oyuncu komutları ekleyen bir eklentidir.</p>
+<h3>Temel komutlar</h3>
+<p>/spawn - Doğma noktasına gitme<br>/back - Önceki konuma dönme<br>/afk - AFK durumu<br>/msg - Özel mesaj<br>/help - Yardım</p>
+</article>
+
+<article class="card" data-category="ekonomi">
+<span class="tag">EKONOMİ</span>
+<h2>Para Sistemi</h2>
+<p>Ekonomi sistemi oyuncuların oyun içi bakiyelerini takip etmelerini sağlar.</p>
+<h3>Komutlar</h3>
+<p>/bal - Bakiyeyi görme<br>/baltop - En zengin oyuncular<br>/pay Oyuncu Miktar - Para gönderme</p>
+</article>
+
+<article class="card" data-category="skyblock">
+<span class="tag">IRIDIUMSKYBLOCK</span>
+<h2>SkyBlock Nedir?</h2>
+<p>SkyBlock modunda oyuncular küçük bir adada başlar ve sınırlı kaynakları kullanarak adalarını geliştirir.</p>
+<h3>Hedefler</h3>
+<p>Adanı büyütmek, kaynak üretmek, adanı geliştirmek ve diğer oyuncularla birlikte çalışmak.</p>
+</article>
+
+<article class="card" data-category="skyblock">
+<span class="tag">IRIDIUMSKYBLOCK</span>
+<h2>İlk Ada</h2>
+<p>SkyBlock dünyasına geçtiğinde ada oluşturma sistemini kullanarak kendi adanı kurabilirsin.</p>
+<h3>Önemli bilgiler</h3>
+<p>Adanı geliştir, kaynaklarını dikkatli kullan ve ada üyelerinle birlikte ilerle.</p>
+</article>
+
+<article class="card" data-category="skyblock">
+<span class="tag">IRIDIUMSKYBLOCK</span>
+<h2>Ada Üyeleri</h2>
+<p>SkyBlock adana başka oyuncuları davet ederek birlikte oynayabilirsin. Davet ve üye yönetimi komutları eklenti ayarlarına bağlıdır.</p>
+</article>
+
+<article class="card" data-category="genel">
+<span class="tag">GÜVENLİK</span>
+<h2>Hesap Güvenliği</h2>
+<p>Hesabını korumak için şifreni kimseyle paylaşma. Yetkili olduğunu söyleyen kişilere bile şifreni verme.</p>
+</article>
+
+<article class="card" data-category="genel">
+<span class="tag">TOPLULUK</span>
+<h2>Sunucu Kuralları</h2>
+<p>Diğer oyunculara saygılı davran. Hile, kötüye kullanım, rahatsız etme ve oyun deneyimini bozan davranışlardan kaçın.</p>
+</article>
+
+<article class="card" data-category="genel">
+<span class="tag">YARDIM</span>
+<h2>Sıkça Sorulan Sorular</h2>
+<h3>Sunucu hangi sürümde?</h3>
+<p>Java Edition 1.21.11.</p>
+<h3>Sunucu adresi nedir?</h3>
+<p>Craftlandtr.aternos.me</p>
+<h3>Hangi modlar bulunuyor?</h3>
+<p>SMP ve IridiumSkyblock.</p>
+</article>
+
+</div>
+<p id="empty" style="display:none;text-align:center;color:#9aabba">Aradığın konu bulunamadı.</p>
+</main>
+
+<footer>
+✦ CRAFTLANDTR · Minecraft Java Edition 1.21.11
+</footer>
+
+<script>
+let current='all';
+function filter(category,button){
+current=category;
+document.querySelectorAll('.categories button').forEach(b=>b.classList.remove('active'));
+button.classList.add('active');
+searchCards();
+}
+const search=document.getElementById('search');
+function searchCards(){
+let query=search.value.toLocaleLowerCase('tr');
+let visible=0;
+document.querySelectorAll('.card').forEach(card=>{
+let category=card.dataset.category;
+let matchesCategory=current==='all'||category===current;
+let matchesText=card.innerText.toLocaleLowerCase('tr').includes(query);
+card.style.display=matchesCategory&&matchesText?'block':'none';
+if(matchesCategory&&matchesText)visible++;
+});
+document.getElementById('empty').style.display=visible?'none':'block';
+}
+search.addEventListener('input',searchCards);
+</script>
+
+</body>
 </html>
