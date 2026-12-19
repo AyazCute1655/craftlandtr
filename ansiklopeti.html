@@ -1,0 +1,283 @@
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CraftLandTR | Sunucu Ansiklopedisi</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#080d18;color:#edf3ff;font-family:Arial,sans-serif}
+header{background:#101a2b;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #263b59}
+.logo{font-size:25px;font-weight:bold;color:#62c5ff}
+nav a{color:#b6c8df;text-decoration:none;margin-left:20px}
+.hero{text-align:center;padding:75px 20px 45px;background:linear-gradient(135deg,#101e35,#09101e)}
+.hero h1{font-size:48px;color:#69c7ff;margin-bottom:15px}
+.hero p{color:#a8b8ce;line-height:1.7}
+.ip{margin-top:25px;display:inline-block;background:#172c45;padding:14px 25px;border-radius:8px;color:#7dd2ff}
+.container{max-width:1200px;margin:auto;padding:25px}
+.search{width:100%;padding:17px;background:#111e31;border:1px solid #304968;border-radius:9px;color:white;font-size:16px;margin:20px 0 35px}
+h2{font-size:27px;margin:35px 0 20px}
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+.category{background:#121f33;border:1px solid #263d5b;border-radius:12px;padding:22px;cursor:pointer;transition:.2s}
+.category:hover{border-color:#65c5ff;transform:translateY(-3px)}
+.category h3{color:#70caff;margin-bottom:10px}
+.category p{color:#aabbd0;font-size:14px;line-height:1.5}
+.articles{display:grid;gap:16px}
+.article{background:#111d30;border:1px solid #263c59;border-radius:12px;padding:24px}
+.article h3{color:#70caff;margin:10px 0}
+.article p{color:#b7c5d8;line-height:1.8}
+.tag{background:#193b59;color:#8bd6ff;padding:6px 10px;border-radius:5px;font-size:12px}
+.commands{margin-top:15px;background:#0a1322;padding:14px;border-radius:8px}
+.commands p{font-size:14px;margin:7px 0}
+code{color:#7dd3fc}
+.hidden{display:none!important}
+footer{text-align:center;background:#101a2b;padding:35px;color:#8294aa;margin-top:70px}
+@media(max-width:650px){header{flex-direction:column;gap:18px}nav a{margin:0 7px}.hero h1{font-size:34px}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">✦ CRAFTLANDTR</div>
+<nav>
+<a href="#tanitim">Sunucu</a>
+<a href="#kategoriler">Kategoriler</a>
+<a href="#ansiklopedi">Ansiklopedi</a>
+</nav>
+</header>
+
+<section class="hero" id="tanitim">
+<h1>CRAFTLANDTR ANSİKLOPEDİ</h1>
+<p>CraftLandTR dünyasındaki sistemleri, özellikleri ve komutları keşfet.<br>
+Minecraft maceran hakkında bilmen gereken her şey burada.</p>
+<div class="ip">Java IP: Craftlandtr.aternos.me</div>
+</section>
+
+<main class="container">
+
+<input class="search" id="search" onkeyup="searchArticles()" placeholder="🔎 Sistem, komut veya özellik ara...">
+
+<h2 id="kategoriler">📚 Ansiklopedi Kategorileri</h2>
+
+<div class="categories">
+<div class="category" onclick="filterCategory('Sunucu')"><h3>🌍 Sunucu Tanıtımı</h3><p>CraftLandTR hakkında genel bilgiler.</p></div>
+<div class="category" onclick="filterCategory('SMP')"><h3>⛏️ SMP Sistemi</h3><p>Survival dünyası ve oynanış özellikleri.</p></div>
+<div class="category" onclick="filterCategory('Essentials')"><h3>🧰 EssentialsX</h3><p>Temel komutlar ve oyuncu araçları.</p></div>
+<div class="category" onclick="filterCategory('SkyBlock')"><h3>🏝️ IridiumSkyblock</h3><p>Ada oluşturma ve SkyBlock mekanikleri.</p></div>
+<div class="category" onclick="filterCategory('Ekonomi')"><h3>💰 Ekonomi</h3><p>Para, bakiye ve alışveriş sistemleri.</p></div>
+<div class="category" onclick="filterCategory('Sosyal')"><h3>👥 Sosyal Sistemler</h3><p>Oyuncular arası etkileşim.</p></div>
+<div class="category" onclick="filterCategory('Güvenlik')"><h3>🛡️ Güvenlik</h3><p>Hesap koruma ve sunucu kuralları.</p></div>
+</div>
+
+<h2 id="ansiklopedi">📖 Sistemlerin Detaylı Anlatımı</h2>
+
+<div class="articles" id="articleList">
+
+<!-- SUNUCU TANITIMI -->
+<div class="article" data-category="Sunucu">
+<span class="tag">SUNUCU TANITIMI</span>
+<h3>CraftLandTR Nedir?</h3>
+<p>CraftLandTR, Minecraft Java Edition üzerinde çalışan, oyunculara farklı oyun deneyimleri sunmayı amaçlayan bir Minecraft sunucusudur. Sunucunun temel oyun modları arasında SMP ve SkyBlock bulunur.</p>
+</div>
+
+<div class="article" data-category="Sunucu">
+<span class="tag">SUNUCU TANITIMI</span>
+<h3>Sunucu Bilgileri</h3>
+<p><b>Sunucu adı:</b> CraftLandTR</p>
+<p><b>IP adresi:</b> Craftlandtr.aternos.me</p>
+<p><b>Platform:</b> Minecraft Java Edition</p>
+<p><b>Sürüm:</b> 1.21.11</p>
+<p><b>Oyun modları:</b> SMP ve SkyBlock</p>
+</div>
+
+<!-- SMP -->
+<div class="article" data-category="SMP">
+<span class="tag">SMP SİSTEMİ</span>
+<h3>Survival Dünyası</h3>
+<p>SMP, oyuncuların aynı dünyada hayatta kalmaya çalıştığı çok oyunculu Survival oyun modudur. Oyuncular kaynak toplayabilir, evler inşa edebilir, madenlere girebilir ve kendi maceralarını yaşayabilir.</p>
+</div>
+
+<div class="article" data-category="SMP">
+<span class="tag">SMP SİSTEMİ</span>
+<h3>Kaynak Toplama ve Gelişim</h3>
+<p>Oyuncular odun, taş, maden ve diğer kaynakları toplayarak ekipmanlarını geliştirebilir. Elde edilen kaynaklar yapı inşa etmek ve oyun içindeki ihtiyaçları karşılamak için kullanılabilir.</p>
+</div>
+
+<div class="article" data-category="SMP">
+<span class="tag">SMP SİSTEMİ</span>
+<h3>Rastgele Işınlanma (RTP)</h3>
+<p>RTP sistemi, oyuncuların rastgele bir konuma ışınlanmasını sağlar. Yeni bölgeler keşfetmek ve kendine uygun bir yer bulmak için kullanılabilir.</p>
+<div class="commands">
+<p><code>/rtp</code> – Rastgele konuma ışınlanma.</p>
+</div>
+</div>
+
+<div class="article" data-category="SMP">
+<span class="tag">SMP SİSTEMİ</span>
+<h3>Ev Sistemi</h3>
+<p>Ev sistemi, oyuncuların belirledikleri konumları kaydetmelerini ve daha sonra bu konumlara geri dönmelerini sağlar.</p>
+<div class="commands">
+<p><code>/sethome</code> – Bulunduğun konumu ev olarak kaydeder.</p>
+<p><code>/home</code> – Kayıtlı evine ışınlanır.</p>
+<p><code>/delhome</code> – Kayıtlı evi siler.</p>
+</div>
+</div>
+
+<!-- ESSENTIALS -->
+<div class="article" data-category="Essentials">
+<span class="tag">ESSENTIALSX</span>
+<h3>EssentialsX Nedir?</h3>
+<p>EssentialsX, Minecraft sunucularına birçok temel komut ve yönetim özelliği ekleyen bir eklentidir. Işınlanma, ev kaydetme, mesajlaşma ve oyuncu yönetimi gibi sistemleri destekler.</p>
+</div>
+
+<div class="article" data-category="Essentials">
+<span class="tag">ESSENTIALSX</span>
+<h3>Oyuncu Işınlanma Komutları</h3>
+<p>Oyuncuların birbirlerine ışınlanmasını ve ışınlanma isteklerini yönetmesini sağlar.</p>
+<div class="commands">
+<p><code>/tpa Oyuncu</code> – Oyuncuya ışınlanma isteği gönderir.</p>
+<p><code>/tpaccept</code> – Gelen ışınlanma isteğini kabul eder.</p>
+<p><code>/tpdeny</code> – Gelen ışınlanma isteğini reddeder.</p>
+<p><code>/spawn</code> – Sunucu başlangıç noktasına gider.</p>
+<p><code>/back</code> – Destekleniyorsa önceki konuma döner.</p>
+</div>
+</div>
+
+<div class="article" data-category="Essentials">
+<span class="tag">ESSENTIALSX</span>
+<h3>Mesajlaşma Sistemi</h3>
+<p>EssentialsX oyuncuların özel mesaj göndermesine ve diğer oyuncularla özel olarak iletişim kurmasına yardımcı olur.</p>
+<div class="commands">
+<p><code>/msg Oyuncu Mesaj</code> – Özel mesaj gönderir.</p>
+<p><code>/r Mesaj</code> – Son özel mesaja cevap verir.</p>
+<p><code>/ignore Oyuncu</code> – Oyuncudan gelen mesajları engeller.</p>
+</div>
+</div>
+
+<div class="article" data-category="Essentials">
+<span class="tag">ESSENTIALSX</span>
+<h3>Ekonomi Komutları</h3>
+<p>EssentialsX Economy etkinse oyuncular bakiye ve para gönderme özelliklerini kullanabilir.</p>
+<div class="commands">
+<p><code>/bal</code> – Bakiyeni gösterir.</p>
+<p><code>/baltop</code> – En yüksek bakiyeye sahip oyuncuları gösterir.</p>
+<p><code>/pay Oyuncu Miktar</code> – Oyuncuya para gönderir.</p>
+</div>
+</div>
+
+<div class="article" data-category="Essentials">
+<span class="tag">ESSENTIALSX</span>
+<h3>Diğer EssentialsX Komutları</h3>
+<div class="commands">
+<p><code>/kit</code> – Kullanılabilir kitleri gösterir.</p>
+<p><code>/rules</code> – Sunucu kurallarını gösterir.</p>
+<p><code>/afk</code> – AFK durumunu değiştirir.</p>
+<p><code>/help</code> – Yardım menüsünü açar.</p>
+</div>
+</div>
+
+<!-- SKYBLOCK -->
+<div class="article" data-category="SkyBlock">
+<span class="tag">IRIDIUMSKYBLOCK</span>
+<h3>IridiumSkyblock Nedir?</h3>
+<p>IridiumSkyblock, Minecraft sunucularına SkyBlock oyun modunu ekleyen bir eklentidir. Oyuncular kendi adalarını oluşturabilir, adalarını geliştirebilir ve diğer oyuncularla birlikte ada yönetebilir.</p>
+</div>
+
+<div class="article" data-category="SkyBlock">
+<span class="tag">IRIDIUMSKYBLOCK</span>
+<h3>Ada Oluşturma</h3>
+<p>Oyuncular kendilerine ait bir SkyBlock adası oluşturabilir. Ada, oyuncunun başlangıç noktası ve gelişim alanıdır.</p>
+<div class="commands">
+<p><code>/is</code> – SkyBlock ada menüsünü açar.</p>
+<p><code>/is create</code> – Desteklenen yapılandırmada ada oluşturur.</p>
+</div>
+</div>
+
+<div class="article" data-category="SkyBlock">
+<span class="tag">IRIDIUMSKYBLOCK</span>
+<h3>Ada Üyeleri</h3>
+<p>Ada sahipleri diğer oyuncuları adalarına davet ederek birlikte oynayabilir. Üye yetkileri ve davet özellikleri eklenti ayarlarına bağlıdır.</p>
+</div>
+
+<div class="article" data-category="SkyBlock">
+<span class="tag">IRIDIUMSKYBLOCK</span>
+<h3>Ada Gelişimi</h3>
+<p>Oyuncular adalarını genişleterek, kaynak toplayarak ve farklı yapılar inşa ederek SkyBlock deneyimlerini geliştirebilir.</p>
+</div>
+
+<div class="article" data-category="SkyBlock">
+<span class="tag">IRIDIUMSKYBLOCK</span>
+<h3>Ada Ziyareti</h3>
+<p>Diğer oyuncuların adalarını ziyaret etmek, onların yapılarını incelemek ve SkyBlock topluluğuyla etkileşim kurmak için kullanılabilir.</p>
+</div>
+
+<!-- EKONOMİ -->
+<div class="article" data-category="Ekonomi">
+<span class="tag">EKONOMİ</span>
+<h3>Oyuncu Bakiyesi</h3>
+<p>Sunucudaki ekonomi sistemi, oyuncuların sahip olduğu oyun içi para miktarını takip eder. Para kazanma ve harcama yöntemleri sunucunun aktif özelliklerine bağlıdır.</p>
+</div>
+
+<div class="article" data-category="Ekonomi">
+<span class="tag">EKONOMİ</span>
+<h3>Vault</h3>
+<p>Vault, farklı eklentilerin ekonomi ve yetki sistemleriyle iletişim kurmasını sağlayan bir köprü eklentisidir. Tek başına oyunculara mağaza veya para kazanma sistemi sağlamaz.</p>
+</div>
+
+<!-- SOSYAL -->
+<div class="article" data-category="Sosyal">
+<span class="tag">SOSYAL</span>
+<h3>Oyuncu İletişimi</h3>
+<p>Oyuncular genel sohbet ve özel mesaj sistemleri aracılığıyla birbirleriyle iletişim kurabilir.</p>
+</div>
+
+<!-- GÜVENLİK -->
+<div class="article" data-category="Güvenlik">
+<span class="tag">GÜVENLİK</span>
+<h3>AuthMe Giriş Sistemi</h3>
+<p>AuthMe, oyuncuların hesaplarını şifreyle korumak ve sunucuya giriş işlemlerini yönetmek için kullanılan bir kimlik doğrulama eklentisidir.</p>
+<div class="commands">
+<p><code>/register Şifre Şifre</code> – İlk kayıt işlemi.</p>
+<p><code>/login Şifre</code> – Sunucuya giriş yapar.</p>
+</div>
+</div>
+
+<div class="article" data-category="Güvenlik">
+<span class="tag">GÜVENLİK</span>
+<h3>Sunucu Kuralları</h3>
+<p>Oyuncuların sunucu düzenini koruması, diğer oyunculara saygılı davranması ve yetkililerin belirlediği kurallara uyması beklenir.</p>
+</div>
+
+</div>
+</main>
+
+<footer>
+<h3>✦ CRAFTLANDTR</h3>
+<p>CraftLandTR Sunucu Ansiklopedisi</p>
+<p>Craftlandtr.aternos.me</p>
+<p>© 2026 CraftLandTR</p>
+</footer>
+
+<script>
+function searchArticles(){
+    const value=document.getElementById("search").value.toLowerCase();
+    document.querySelectorAll(".article").forEach(article=>{
+        article.classList.toggle("hidden",!article.innerText.toLowerCase().includes(value));
+    });
+}
+
+function filterCategory(category){
+    document.getElementById("search").value="";
+    document.querySelectorAll(".article").forEach(article=>{
+        article.classList.toggle("hidden",article.dataset.category!==category);
+    });
+    document.getElementById("ansiklopedi").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
+```
